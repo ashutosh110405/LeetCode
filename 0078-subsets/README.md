@@ -1,4 +1,4 @@
-# [78. Subsets](https://leetcode.com/problems/subsets/submissions/2207353031/)
+# [78. Subsets](https://leetcode.com/problems/subsets/submissions/2207353941/)
 
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square)
 ![Language: python3](https://img.shields.io/badge/Language-python3-blue?style=flat-square)
