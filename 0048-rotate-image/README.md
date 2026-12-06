@@ -1,7 +1,9 @@
-# [48. Rotate Image](https://leetcode.com/problems/rotate-image/description/)
+# [48. Rotate Image](https://leetcode.com/problems/rotate-image/submissions/2210964575/)
 
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square)
 ![Language: python3](https://img.shields.io/badge/Language-python3-blue?style=flat-square)
+![Runtime](https://img.shields.io/badge/Runtime-N%2FA-success?style=flat-square)
+![Memory](https://img.shields.io/badge/Memory-N%2FA-informational?style=flat-square)
 
 
 ### Topics
