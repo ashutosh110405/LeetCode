@@ -1,9 +1,7 @@
-# [197. Rising Temperature](https://leetcode.com/problems/rising-temperature/submissions/2214899164/)
+# [197. Rising Temperature](https://leetcode.com/problems/rising-temperature/description/)
 
 ![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-brightgreen?style=flat-square)
 ![Language: sql](https://img.shields.io/badge/Language-sql-blue?style=flat-square)
-![Runtime](https://img.shields.io/badge/Runtime-N%2FA-success?style=flat-square)
-![Memory](https://img.shields.io/badge/Memory-N%2FA-informational?style=flat-square)
 
 
 ### Topics
