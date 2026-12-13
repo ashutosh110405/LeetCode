@@ -1,7 +1,9 @@
-# [194. Transpose File](https://leetcode.com/problems/transpose-file/)
+# [194. Transpose File](https://leetcode.com/problems/transpose-file/submissions/2216258744/)
 
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square)
 ![Language: python3](https://img.shields.io/badge/Language-python3-blue?style=flat-square)
+![Runtime](https://img.shields.io/badge/Runtime-N%2FA-success?style=flat-square)
+![Memory](https://img.shields.io/badge/Memory-N%2FA-informational?style=flat-square)
 
 
 ### Topics
