@@ -1,7 +1,9 @@
-# [99. Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/description/)
+# [99. Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/submissions/2220666455/)
 
 ![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square)
 ![Language: python3](https://img.shields.io/badge/Language-python3-blue?style=flat-square)
+![Runtime](https://img.shields.io/badge/Runtime-N%2FA-success?style=flat-square)
+![Memory](https://img.shields.io/badge/Memory-N%2FA-informational?style=flat-square)
 
 
 ### Topics
